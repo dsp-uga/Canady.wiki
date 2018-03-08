@@ -47,6 +47,7 @@ Once the model was trained, the results were calculated and efficiency was teste
 In order to make the output more efficient we tried to play with various parameters of the model on each individual dataset such that we can get a better values for each particular set of parameters.
 The research includes the following:
 
+![](https://github.com/dsp-uga/Canady/blob/Hiten/data_analysis)
 
 [Reference](https://github.com/thunder-project/thunder-extraction)
 
