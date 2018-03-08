@@ -17,4 +17,7 @@ Then you can just import your NMF library from thunder by using the following co
 Basically we are using NMF (Non-Negative Matrix Factorization) in our project code which is basically to ind two non-negative matrices:
 (W, H) whose product approximates the non- negative matrix X. This factorization can be used for example for dimensionality reduction and feature extraction.
 
+
 [Git-hub Project Thunder Extraction](https://github.com/thunder-project/thunder-extraction)
+
+[NMF-Wikipedia](https://en.wikipedia.org/wiki/Non-negative_matrix_factorization)
