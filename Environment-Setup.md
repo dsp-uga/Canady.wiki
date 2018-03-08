@@ -32,7 +32,7 @@ To install Thunder:
 
 It is built on numpy, scipy, scikit-learn, and scikit-image, and is compatible with Python 2.7+ and 3.4+
 
-# Loading Thunder
+### Loading Thunder
 
 To use thunder on your machine just import the installed thunder package in your code.
 
