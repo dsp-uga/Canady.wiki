@@ -17,7 +17,7 @@ Unet-Implementation for image segmentation
 
 [Python Jupyter Notebook](http://jupyter.org/)
 
-[Tensor Flow](https://www.tensorflow.org/)
+[Keras](https://keras.io/)
 
 ## Contributor
 Vyom Shrivastava <br>
