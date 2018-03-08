@@ -14,8 +14,6 @@ Then you can just import your NMF library from thunder by using the following co
 
 `from extraction import NMF`
 
-* NMF Function and Variable
-
  
 ## NMF
 Basically we are using NMF (Non-Negative Matrix Factorization) in our project code which is basically to ind two non-negative matrices:
