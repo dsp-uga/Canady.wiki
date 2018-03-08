@@ -22,3 +22,13 @@ To install Keras:
 `sudo pip install keras`
 
 For more detailed installation instruction, please refer to https://keras.io/#installation
+
+##Thunder
+Thunder is a modular collection of tools for the analysis of image and time series data in Python. Supports fast and interactive analysis of small, medium, or very large datasets. Runs locally or against a Spark distributed Environment.
+All data structures and analyses in Thunder are designed to run identically and with the same API whether local or distributed.
+
+To install Thunder
+`pip install thunder-python`
+
+ It is built on numpy, scipy, scikit-learn, and scikit-image, and is compatible with Python 2.7+ and 3.4+
+
