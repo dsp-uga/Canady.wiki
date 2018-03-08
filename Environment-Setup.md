@@ -30,5 +30,16 @@ All data structures and analyses in Thunder are designed to run identically and 
 To install Thunder:
 `pip install thunder-python`
 
- It is built on numpy, scipy, scikit-learn, and scikit-image, and is compatible with Python 2.7+ and 3.4+
+It is built on numpy, scipy, scikit-learn, and scikit-image, and is compatible with Python 2.7+ and 3.4+
+
+# Loading Thunder
+
+To use thunder on your machine just import the installed thunder package in your code.
+
+`import thunder as td`
+
+Thunder usually doesn't require Spark and can run locally without it, but Spark and Thunder work great together! For this project we are configuring spark engine are running thunder locally on it.
+For more details please refer the Spark Documentation:
+
+http://spark.apache.org/docs/latest/
 
