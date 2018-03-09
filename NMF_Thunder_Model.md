@@ -21,15 +21,15 @@ where `train`=training data and`test`=testing data
 where,the algorithm takes the following parameters.
 `k` number of components to estimate per block
 
-`max_size` maximum size of each region
+`max_size` is maximum size of each region
 
-`min_size` minimum size for each region
+`min_size` is minimum size for each region
 
-`max_iter` maximum number of algorithm iterations
+`max_iter` is maximum number of algorithm iterations
 
-`percentile` value for thresholding (higher means more thresholding)
+`percentile`is value for thresholding (higher means more thresholding)
 
-`overlap` value for determining whether to merge (higher means fewer merges)
+`overlap` is value for determining whether to merge (higher means fewer merges)
 
 Now once the algorithm is created we fit our data into the above define algorithm
 
