@@ -38,6 +38,13 @@ To use thunder on your machine just import the installed thunder package in your
 
 `import thunder as td`
 
+We used the thunder extraction library from thunder which has the NMF model that we used to extract the neuron regions.
+Use the following command to install the thunder extraction: 
+`pip install thunder-extraction`
+
+To use the NMF just import the following:
+`pip install thunder-extraction`
+
 Thunder usually doesn't require Spark and can run locally without it, but Spark and Thunder work great together! For this project we are configuring spark engine are running thunder locally on it.
 For more details please refer the Spark Documentation:
 
