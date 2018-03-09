@@ -23,3 +23,7 @@ $ python3 independent neurons.py
 ```
 $ python3 unet.py --mode train --image_path \home\user\data\images --mask_path \home\user\data\masks  --save_path \home\user\results\
 ```
+
+# NMF:
+* NMF_CombinedDataset: Gets neuron coordinate regions of all test dataset at once.
+* NMF_SingleDataset: Gets neuron coordinate regions of a single dataset at a time
