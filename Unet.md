@@ -7,6 +7,8 @@ We extract the coordinates in the JSON file and transform each set of coordinate
 We removed the overlapping and adjacent pixels that belong to different neurons so that the neurons are independent of each other.
 ### Combining Image
 We sum up all masks in order to combine all images of each neuron into a single image. For the training images, we first transform each tiff image into an np array, and then sum up all np arrays which are created from images belong to a single folder. In total, our training set contains 19 samples, each of which consists of a single input image and a mask.
+### Normalizing Image
+We normalize the images by subtracting them by mean and dividing by standard deviation
 ### Sample image for training
 The pictures show one sample of image and mask created in the preprocessing process.
 ![](https://github.com/dsp-uga/Canady/blob/Ailing/intermediate%20output/mask.png)
